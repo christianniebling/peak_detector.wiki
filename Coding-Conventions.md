@@ -18,7 +18,7 @@ Inline comments are generally frowned upon in this repo. Please make comments pr
 # This function does X
 some_weird_function()
 
-other_function() # This is a terrible way to comment code, especially if the inline comment in question is exceedingly long. It makes it a real pain to ready and scroll all the way horizontally to see the end. 
+other_function() # This is a terrible way to comment code, especially if the inline comment in question is exceedingly long. It makes it a real pain to read and scroll all the way horizontally to see the end. 
 ```
 
 ### Line limits
